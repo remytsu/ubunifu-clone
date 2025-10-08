@@ -49,12 +49,11 @@
     display: flex;
     align-items: center;
     justify-content: flex-end;
-    gap: -;
     border: none;
     border-radius: 40px;
     background-color: rgb(153, 153, 153);
     /* padding: 20px 20px; */
-   margin-left: 350px;
+    margin-left: 350px;
     cursor: pointer;
 }
 
@@ -126,6 +125,11 @@
     letter-spacing: -8px;
 }
 
+.animate__animated.animate__fadeInRight{
+    animation-duration: 550ms;
+    animation-delay: 0.9s;
+}
+
 .future p{
     font-size: 25px;
     color: rgba(255, 255, 255, 0.726);
@@ -177,18 +181,15 @@
     margin-left: -40px;
 }
 
-.innovation{
-    /* background-image: url(/images/nyumbani3.JPG); */
-}
-
 .innovation p{
     font-size: 35px;
     font-weight: 700;
-    color: transparent;
+    margin-left: -40px;
+    /* color: transparent; */
     /* opacity: 0.1; */
     background-image: inherit;
     background-clip: text;
-    -webkit-text-fill-color: transparent;
+    /* -webkit-text-fill-color: transparent; */
     /* background-color: #ff214f; */
 }
 
@@ -204,4 +205,101 @@
     margin: 25px;
     top: 0;
     right: 0;
+}
+
+#page-2{
+    height: 100vh;
+    width: 100%;
+}
+
+.worked-here{
+    height: 30%;
+    width: 80%;
+    margin-top: 150px;
+    margin-left: 100px;
+}
+
+.worked-here p{
+    margin-bottom: 30px;
+}
+
+.places{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.worked-here ul{
+    list-style: none;
+}
+
+.img1{
+    animation-delay: 0.20s;
+    animation-duration: 200ms;
+}
+
+.img2{
+    animation-delay: 1.20s;
+    animation-duration: 300ms;
+}
+
+.img3{
+    animation-duration: 400ms;
+    animation-delay: 2.20s;
+}
+
+.img4{
+    animation-duration: 500ms;
+    animation-delay: 3.20s;
+}
+
+.img5{
+    animation-duration: 600ms;
+    animation-delay: 4.20s;
+}
+
+.img1, .img2, .img3, .img4, .img5{
+    animation: ease;
+}
+
+.maincontainer{
+    height: 40%;
+    width: 80%;
+    display: flex;
+}
+
+.box1{
+    height: 100%;
+    width: 50%;
+}
+
+.box2{
+    height: 100%;
+    width: 50%;
+    text-align: left;
+}
+
+.circle{
+    height: 250px;
+    width: 250px;
+    background-color: blue;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.tano{
+    font-size: 120px;
+    font-weight: 900;
+    color: white;
+}
+
+.plus{
+    position: relative;
+    font-size: 30px;
+    color: white;
+    font-weight: 800;
+    bottom: 40px;
 }
